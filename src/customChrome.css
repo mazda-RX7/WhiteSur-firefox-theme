@@ -4,11 +4,11 @@
    Menus get KDE compositor blur (separate windows); this element is inside
    the browser window so no compositor blur — use opaque background instead. */
 .urlbarView {
-	background-color: var(--toolbar-field-focus-background-color, rgba(30, 30, 46, 0.92)) !important;
+	background-color: var(--toolbar-field-background-color-focus, var(--toolbar-field-focus-background-color, rgba(30, 30, 46, 0.92))) !important;
 	background-image: none !important;
 }
 
 panel[type="autocomplete-richlistbox"] {
-	background-color: var(--toolbar-field-focus-background-color, rgba(30, 30, 46, 0.92)) !important;
+	background-color: var(--toolbar-field-background-color-focus, var(--toolbar-field-focus-background-color, rgba(30, 30, 46, 0.92))) !important;
 	background-image: none !important;
 }
