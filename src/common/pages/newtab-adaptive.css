@@ -1,3 +1,4 @@
+@-moz-document url("about:newtab"), url("about:home") {
 /* about:newtab */
 
 .context-menu {
@@ -37,4 +38,6 @@
 	width: 12px !important;
 	inset-inline-start: 3px;
 	bottom: 3px;
+}
+
 }
